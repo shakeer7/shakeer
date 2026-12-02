@@ -672,12 +672,12 @@ function HeroSection() {
         </div>
       </div>
 
-      <div className="container-tight relative z-10 px-5 pb-16 pt-16 sm:px-8 sm:pb-20 sm:pt-36 lg:pb-28">
-        <div className="relative flex flex-col gap-4 md:grid md:items-center md:grid-cols-[minmax(0,1fr)_auto] md:gap-16 lg:gap-24">
+      <div className="container-tight relative z-10 px-5 pb-16 pt-16 max-[359px]:px-4 max-[359px]:pt-8 sm:px-8 sm:pb-20 sm:pt-36 lg:pb-28">
+        <div className="relative flex flex-col gap-2 md:grid md:items-center md:grid-cols-[minmax(0,1fr)_auto] md:gap-16 lg:gap-24">
           {/* Left — identity */}
           <div className="relative z-10 max-w-xl text-center md:text-left">
             <Reveal hero>
-              <div className="inline-flex items-center gap-2.5 rounded-full border border-border/70 bg-background/40 px-4 py-1.5 text-[0.7rem] font-medium uppercase tracking-[0.12em] text-muted-foreground sm:tracking-[0.2em]">
+              <div className="inline-flex items-center gap-2.5 rounded-full border border-border/70 bg-background/40 px-4 py-1.5 text-[0.7rem] font-medium uppercase tracking-[0.12em] text-muted-foreground max-[359px]:gap-1.5 max-[359px]:px-2.5 max-[359px]:text-[0.58rem] max-[359px]:tracking-normal sm:tracking-[0.2em]">
                 <span className="relative flex h-2 w-2">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
@@ -687,20 +687,20 @@ function HeroSection() {
             </Reveal>
 
             <Reveal delay={1} hero>
-              <p className="mt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground sm:mt-7 sm:text-xs sm:tracking-[0.34em]">
+              <p className="mt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground max-[359px]:mt-2 sm:mt-7 sm:text-xs sm:tracking-[0.34em]">
                 DevOps Engineer <span className="text-primary">·</span> Cloud <span className="text-primary">·</span> MLOps
               </p>
             </Reveal>
 
             <Reveal delay={1} hero>
-              <h1 className="hero-name-shine mt-3 max-w-[10ch] font-display text-[clamp(2.65rem,8vw,6.6rem)] font-bold tracking-[-0.055em] leading-[0.92] sm:mt-4 sm:text-[clamp(3.2rem,8vw,6.6rem)]">
+              <h1 className="hero-name-shine mt-3 max-w-[10ch] font-display text-[clamp(2.65rem,8vw,6.6rem)] font-bold tracking-[-0.055em] leading-[0.92] max-[359px]:mt-2 sm:mt-4 sm:text-[clamp(3.2rem,8vw,6.6rem)]">
                 {DISPLAY_NAME}
                 <span className="text-primary">.</span>
               </h1>
             </Reveal>
 
             <Reveal delay={2} hero>
-              <p className="mx-auto mt-3 max-w-md text-[0.95rem] leading-relaxed text-muted-foreground sm:mt-7 sm:text-lg md:mx-0">
+              <p className="mx-auto mt-3 max-w-md text-[0.95rem] leading-relaxed text-muted-foreground max-[359px]:mt-2 sm:mt-7 sm:text-lg md:mx-0">
                 Building scalable, secure, and automated cloud platforms with Azure, Kubernetes, and CI/CD.
               </p>
             </Reveal>
@@ -712,7 +712,7 @@ function HeroSection() {
             </Reveal>
 
             <Reveal delay={3} hero>
-              <div className="mt-0 flex flex-wrap items-center justify-center gap-2 sm:mt-6 sm:gap-3 md:mt-10 md:justify-start">
+              <div className="mt-2 flex flex-wrap items-center justify-center gap-2 sm:mt-6 sm:gap-3 md:mt-10 md:justify-start">
                 <a
                   href="mailto:mds.shakeer@gmail.com"
                   className="hero-cta-glow group inline-flex items-center gap-2 rounded-full bg-primary px-4 py-3 text-sm font-semibold tracking-wide text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 sm:px-7"
@@ -732,7 +732,7 @@ function HeroSection() {
             </Reveal>
 
             <Reveal delay={3} hero>
-              <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-muted-foreground sm:mt-8 sm:gap-x-5 sm:gap-y-2 sm:text-sm md:mt-10 md:justify-start">
+              <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-muted-foreground max-[359px]:mt-2 sm:mt-8 sm:gap-x-5 sm:gap-y-2 sm:text-sm md:mt-10 md:justify-start">
                 <a href="https://github.com/shakeer7" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 transition-colors hover:text-foreground">
                   <Github className="h-4 w-4" />
                   GitHub
@@ -748,7 +748,7 @@ function HeroSection() {
                   Substack
                 </a>
                 <span className="hidden text-foreground/20 sm:inline">/</span>
-                <span className="inline-flex items-center gap-1.5">
+                <span className="inline-flex items-center gap-1.5 max-[389px]:hidden">
                   <MapPin className="h-4 w-4" />
                   Hyderabad, India
                 </span>
@@ -760,7 +760,7 @@ function HeroSection() {
           <Reveal delay={2} hero className="flex justify-center md:mt-0 md:block md:justify-self-end">
             <div className="hero-portrait-float relative w-fit">
               <div className="absolute -inset-5 rounded-[2.5rem] bg-primary/20 blur-3xl" />
-              <div className="hero-portrait-sheen relative w-36 overflow-hidden rounded-[1.5rem] border border-white/20 bg-background/60 shadow-2xl shadow-black/30 sm:w-48 md:w-80">
+              <div className="hero-portrait-sheen relative w-36 overflow-hidden rounded-[1.5rem] border border-white/20 bg-background/60 shadow-2xl shadow-black/30 max-[389px]:w-28 sm:w-48 md:w-80">
                 <img
                   src="/images/shakeer-profile.jpeg"
                   alt="" aria-hidden="true"
@@ -769,14 +769,14 @@ function HeroSection() {
                   height={853}
                 />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/80 via-black/20 to-transparent px-4 pb-4 pt-16 text-white sm:px-5 sm:pb-5">
-                  <span className="font-mono text-[0.6rem] uppercase tracking-[0.28em]">Profile / 01</span>
+                  <span className="font-mono text-[0.6rem] uppercase tracking-[0.28em] max-[389px]:hidden">Profile / 01</span>
                   <span className="hidden text-xs text-white/70 sm:inline">Hyderabad</span>
                 </div>
               </div>
-              <div className="absolute -right-4 -top-4 rounded-full border border-border/70 bg-background/90 px-3 py-2 font-mono text-[0.58rem] uppercase tracking-[0.22em] text-muted-foreground shadow-lg md:-right-5 md:-top-5">
+              <div className="absolute -right-4 -top-4 rounded-full border border-border/70 bg-background/90 px-3 py-2 font-mono text-[0.58rem] uppercase tracking-[0.22em] text-muted-foreground shadow-lg max-[639px]:hidden md:-right-5 md:-top-5">
                 Cloud · MLOps
               </div>
-              <p className="mt-3 text-center font-mono text-[0.6rem] uppercase tracking-[0.35em] text-muted-foreground sm:mt-5">
+              <p className="mt-3 text-center font-mono text-[0.6rem] uppercase tracking-[0.35em] text-muted-foreground max-[389px]:hidden sm:mt-5">
                 shakeer.online
               </p>
             </div>
