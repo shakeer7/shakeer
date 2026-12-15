@@ -693,7 +693,7 @@ function HeroSection() {
             </Reveal>
 
             <Reveal delay={1} hero>
-              <h1 className="hero-name-shine mt-3 max-w-[10ch] font-display text-[clamp(2.65rem,8vw,6.6rem)] font-bold tracking-[-0.055em] leading-[0.92] max-[359px]:mt-2 sm:mt-4 sm:text-[clamp(3.2rem,8vw,6.6rem)]">
+              <h1 className="hero-name-shine mx-auto mt-3 max-w-[10ch] font-display text-[clamp(2.65rem,8vw,6.6rem)] font-bold tracking-[-0.055em] leading-[0.92] max-[359px]:mt-2 sm:mt-4 sm:text-[clamp(3.2rem,8vw,6.6rem)] md:mx-0">
                 {DISPLAY_NAME}
                 <span className="text-primary">.</span>
               </h1>
