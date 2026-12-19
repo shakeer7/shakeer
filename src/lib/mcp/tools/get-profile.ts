@@ -2,8 +2,8 @@ import { defineTool } from "@lovable.dev/mcp-js";
 
 const profile = {
   name: "Shakeer Mohammed",
-  title: "DevOps / Cloud Engineer | MLOps Enthusiast",
-  location: "Hyderabad, India",
+  title: "Azure DevOps Engineer | Platform Engineering | SRE",
+  location: "Hyderabad, Telangana, India",
   email: "mds.shakeer@gmail.com",
     links: {
       github: "https://github.com/shakeer7",
@@ -13,7 +13,7 @@ const profile = {
       website: "https://shakeer.lovable.app",
     },
   about:
-    "Cloud & DevOps Engineer with 4+ years of experience designing, automating, and managing cloud infrastructure, CI/CD pipelines, containerized apps, and IaC on Azure and AWS. Expanding into MLOps, Platform Engineering, and AI-driven infrastructure automation.",
+    "Azure DevOps Engineer with 4+ years of experience in cloud infrastructure, CI/CD, Kubernetes, and production support. Primary experience in Azure, hands-on AWS work, and exposure to GCP; expanding into platform engineering, SRE, and AI-driven infrastructure automation.",
   mission:
     "To build scalable, secure, and automated cloud platforms that help organizations deliver software faster and improve reliability.",
 };

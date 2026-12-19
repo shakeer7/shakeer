@@ -1,6 +1,6 @@
 # Shakeer Mohammed
 
-### DevOps Engineer (Azure) | Cloud Engineer | MLOps Enthusiast
+### Azure DevOps Engineer | Platform Engineering | SRE
 
 📍 Hyderabad, India
 📧 [mds.shakeer@gmail.com](mailto:mds.shakeer@gmail.com)
@@ -12,11 +12,11 @@ Contributor to the OpenSRE community: https://github.com/Tracer-Cloud/opensre
 
 ## About Me
 
-Cloud & DevOps Engineer with 3+ years of experience in designing, automating, and managing cloud infrastructure, CI/CD pipelines, containerized applications, and Infrastructure as Code solutions.
+Azure DevOps Engineer with 4+ years of experience in cloud infrastructure, CI/CD, Kubernetes, and production support. Azure is my primary cloud, with hands-on AWS work and exposure to GCP.
 
-Experienced in Azure and AWS cloud environments, with hands-on expertise in Kubernetes, Docker, Terraform, Bicep, GitHub Actions, Jenkins, and automation. I care about building scalable, secure, and highly available systems.
+Experienced in Azure migrations, Terraform, Azure Bicep, Azure DevOps pipelines, Kubernetes, and production operations. I care about building scalable, secure, and highly available systems.
 
-Currently expanding expertise in MLOps, Platform Engineering, and AI-driven infrastructure automation. I advocate for DevOps, continuous improvement, and knowledge sharing.
+Currently expanding expertise in Platform Engineering, SRE, and AI-driven infrastructure automation. I advocate for DevOps, continuous improvement, and knowledge sharing.
 
 ---
 
@@ -26,29 +26,33 @@ Currently expanding expertise in MLOps, Platform Engineering, and AI-driven infr
 
 * Microsoft Azure
 * Amazon Web Services (AWS)
+* Google Cloud Platform (GCP)
 
 ### DevOps & Automation
 
 * Azure DevOps
 * GitHub Actions
-* Jenkins
+* Argo CD
 * CI/CD Pipelines
-* Infrastructure as Code (Terraform, Bicep)
+* Infrastructure as Code (Terraform, Azure Bicep, Ansible)
 
 ### Containers & Orchestration
 
 * Docker
 * Kubernetes
+* Helm
 
 ### Monitoring & Observability
 
-* Prometheus
-* Grafana
+* Datadog
+* Azure Monitor, Application Insights, Log Analytics, and KQL
+* Prometheus and Grafana
 
 ### Programming & Scripting
 
 * Python
 * Bash
+* PowerShell
 
 ### Version Control
 
@@ -59,29 +63,29 @@ Currently expanding expertise in MLOps, Platform Engineering, and AI-driven infr
 
 ## Professional Experience
 
-### DevOps Engineer (Azure) | London Stock Exchange Group (LSEG)
+### Azure DevOps Engineer | Client: US-based Financial Services
 
-**Tata Consultancy Services (TCS)** | Hyderabad, India
+**Wipro** | Hyderabad, India | August 2025 – Present
 
-* Supported Azure cloud infrastructure and DevOps operations.
-* Built and maintained CI/CD pipelines for application deployments.
-* Automated operational workflows and deployment processes.
-* Implemented monitoring and observability solutions.
-* Collaborated with development and operations teams to improve release efficiency and platform reliability.
+* Supported on-premises-to-Azure migration, Azure Landing Zone, and shared platform services.
+* Provisioned infrastructure with reusable Terraform modules.
+* Supported Azure networking, access controls, and migration connectivity validation.
 
-### Cloud & DevOps Engineer | Wedbush Securities
+### Azure Cloud Administration, DevOps & SRE | Client: US-based Education Services
+
+**Tata Consultancy Services (TCS)** | Hyderabad, India | June 2022 – July 2025
+
+* Supported Azure infrastructure and production releases for EdTech workloads.
+* Built and maintained 20+ Azure DevOps pipelines and supported Terraform-based infrastructure changes.
+* Supported AKS, ServiceNow L2 incidents, monitoring, root-cause documentation, and VM patching.
+
+### Cloud & DevOps Engineer | Client: US-based Financial Services
 
 **Tata Consultancy Services (TCS)**
 
-* Supported migration from on-premises infrastructure to Microsoft Azure.
-* Assisted in cloud setup, deployment, and migration activities.
-* Helped ensure minimal downtime during migration initiatives.
-* Contributed to cloud adoption and modernization efforts.
-
-### Tata Consultancy Services (TCS)
-
-**Cloud & DevOps Engineer**
-June 2022 – July 2025
+* Contributed to an on-premises-to-Azure migration and Azure Landing Zone components.
+* Provisioned Azure infrastructure with Azure Bicep and built Azure DevOps CI/CD pipelines.
+* Supported hybrid connectivity, cutover planning, and post-migration validation.
 
 ---
 
@@ -90,7 +94,7 @@ June 2022 – July 2025
 ### Executive Program in Applied Business Analytics
 
 Indian School of Business (ISB)
-Expected: March 2026
+Expected: July 2026
 
 ### MBA (PG)
 

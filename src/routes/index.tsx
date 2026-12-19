@@ -10,6 +10,7 @@ import {
   MapPin,
   Mail,
   Phone,
+  Download,
   Github,
   Linkedin,
   ChevronDown,
@@ -34,6 +35,7 @@ import {
   GraduationCap,
 } from "lucide-react";
 import heroAnimeBg from "../assets/hero-anime-bg.jpg.asset.json";
+import resumePdf from "../assets/shakeer-mohammed-resume.pdf.asset.json";
 import isbLogo from "../assets/isb-logo.png.asset.json";
 import cbitLogo from "../assets/cbit-logo.png.asset.json";
 import sruLogo from "../assets/sru-logo.png.asset.json";
@@ -188,7 +190,7 @@ function buildExperienceJsonLd() {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#profilepage`,
         url: `${SITE_URL}/`,
-        name: "Shakeer Mohammed — DevOps / Cloud Engineer",
+        name: "Shakeer Mohammed — Azure DevOps Engineer | Platform Engineering | SRE",
         mainEntity: { "@id": PERSON_ID },
       },
       {
@@ -196,7 +198,7 @@ function buildExperienceJsonLd() {
         "@id": PERSON_ID,
         name: "Shakeer Mohammed",
         url: `${SITE_URL}/`,
-        jobTitle: "DevOps / Cloud Engineer",
+        jobTitle: "Azure DevOps Engineer | Platform Engineering | SRE",
         worksFor: experiences.map((exp) => ({
           "@type": "Organization",
           name: exp.company,
@@ -210,17 +212,17 @@ function buildExperienceJsonLd() {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Shakeer Mohammed — DevOps / Cloud Engineer (Azure, Kubernetes)" },
+      { title: "Shakeer Mohammed — Azure DevOps Engineer (Platform Engineering, SRE)" },
       {
         name: "description",
         content:
-          "Portfolio of Shakeer Mohammed — Azure DevOps & Cloud Engineer with 4+ years in CI/CD, Kubernetes, Terraform and MLOps across Azure and AWS.",
+          "Portfolio of Shakeer Mohammed — Azure DevOps Engineer with 4+ years in cloud migration, CI/CD, Kubernetes, Terraform, and production operations across Azure, AWS, and GCP.",
       },
-      { property: "og:title", content: "Shakeer Mohammed — DevOps / Cloud Engineer" },
+        { property: "og:title", content: "Shakeer Mohammed — Azure DevOps Engineer" },
       {
         property: "og:description",
         content:
-          "Azure DevOps & Cloud Engineer: CI/CD pipelines, Kubernetes, Terraform, observability and MLOps.",
+          "Azure DevOps, platform engineering, SRE, CI/CD, Kubernetes, Terraform, observability, and cloud migration across Azure, AWS, and GCP.",
       },
       { property: "og:url", content: "https://shakeer.online/" },
     ],
@@ -688,7 +690,7 @@ function HeroSection() {
 
             <Reveal delay={1} hero>
               <p className="mt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground max-[359px]:mt-2 sm:mt-7 sm:text-xs sm:tracking-[0.34em]">
-                DevOps Engineer <span className="text-primary">·</span> Cloud <span className="text-primary">·</span> MLOps
+                Azure DevOps <span className="text-primary">·</span> Platform Engineering <span className="text-primary">·</span> SRE
               </p>
             </Reveal>
 
@@ -701,7 +703,7 @@ function HeroSection() {
 
             <Reveal delay={2} hero>
               <p className="mx-auto mt-3 max-w-md text-[0.95rem] leading-relaxed text-muted-foreground max-[359px]:mt-2 sm:mt-7 sm:text-lg md:mx-0">
-                Building scalable, secure, and automated cloud platforms with Azure, Kubernetes, and CI/CD.
+                Building Azure-first platforms with Kubernetes, CI/CD, and infrastructure as code—with hands-on AWS and exposure to GCP.
               </p>
             </Reveal>
 
@@ -874,10 +876,10 @@ function AboutSection() {
               Passionate about cloud, automation & reliability
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Cloud & DevOps Engineer with <strong className="text-foreground">4+ years</strong> of experience in designing, automating, and managing cloud infrastructure, CI/CD pipelines, containerized applications, and Infrastructure as Code solutions.
+              Azure DevOps Engineer with <strong className="text-foreground">4+ years</strong> of experience in cloud infrastructure, CI/CD, Kubernetes, and production support. Azure is my primary cloud, with hands-on AWS work and exposure to GCP.
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Experienced in <strong className="text-foreground">Azure and AWS</strong> cloud environments, with hands-on expertise in Kubernetes, Docker, Terraform, GitHub Actions, Argo CD, Helm, and automation. Currently expanding expertise in <strong className="text-foreground">MLOps, Platform Engineering, and AI-driven infrastructure automation</strong>.
+              Experienced in Azure migrations, Terraform, Azure Bicep, Azure DevOps pipelines, Kubernetes, and production operations. I am expanding into <strong className="text-foreground">Platform Engineering, SRE, and AI-driven infrastructure automation</strong>.
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
               I advocate for DevOps, continuous improvement, and knowledge sharing.
@@ -921,18 +923,30 @@ const skillCategories: {
     skills: [
       { name: "Microsoft Azure", slug: "microsoftazure" },
       { name: "Amazon Web Services (AWS)", slug: "amazonwebservices" },
+      { name: "Google Cloud Platform (GCP)" },
     ],
   },
   {
-    title: "DevOps & Automation",
+    title: "Azure Services",
+    icon: Server,
+    skills: [
+      { name: "Azure Kubernetes Service (AKS)" },
+      { name: "Virtual Machines" },
+      { name: "Storage" },
+      { name: "Key Vault" },
+      { name: "Azure Monitor" },
+      { name: "Log Analytics" },
+      { name: "Application Insights" },
+    ],
+  },
+  {
+    title: "CI/CD & GitOps",
     icon: GitBranch,
     skills: [
       { name: "Azure DevOps", slug: "azuredevops" },
       { name: "GitHub Actions", slug: "githubactions" },
-      { name: "Ansible", slug: "ansible" },
-      { name: "CI/CD Pipelines" },
-      { name: "Terraform (IaC)", slug: "terraform" },
-      { name: "Azure Bicep" },
+      { name: "Argo CD", slug: "argocd" },
+      { name: "Git", slug: "git" },
     ],
   },
   {
@@ -942,17 +956,15 @@ const skillCategories: {
       { name: "Docker", slug: "docker" },
       { name: "Kubernetes", slug: "kubernetes" },
       { name: "Helm", slug: "helm" },
-      { name: "Argo CD", slug: "argocd" },
     ],
   },
   {
-    title: "Security",
-    icon: Shield,
+    title: "Infrastructure as Code",
+    icon: FileCode,
     skills: [
-      { name: "SonarQube", slug: "sonar" },
-      { name: "Trivy", slug: "trivy" },
-      { name: "OWASP ZAP", slug: "owasp" },
-      { name: "Nuclei" },
+      { name: "Terraform (IaC)", slug: "terraform" },
+      { name: "Azure Bicep" },
+      { name: "Ansible", slug: "ansible" },
     ],
   },
   {
@@ -960,36 +972,50 @@ const skillCategories: {
     icon: Monitor,
     skills: [
       { name: "Datadog", slug: "datadog" },
+      { name: "Azure Monitor" },
+      { name: "Application Insights" },
+      { name: "Log Analytics" },
       { name: "Prometheus", slug: "prometheus" },
       { name: "Grafana", slug: "grafana" },
+      { name: "KQL" },
     ],
   },
   {
-    title: "MLOps & Machine Learning",
+    title: "Identity & Access",
+    icon: Shield,
+    skills: [
+      { name: "Microsoft Entra ID" },
+      { name: "Azure RBAC" },
+      { name: "Managed Identities" },
+    ],
+  },
+  {
+    title: "AI & AIOps",
     icon: Cpu,
     skills: [
-      { name: "Python", slug: "python" },
-      { name: "Pandas", slug: "pandas" },
-      { name: "Scikit-learn", slug: "scikitlearn" },
-      { name: "MLflow", slug: "mlflow" },
-      { name: "DVC", slug: "dvc" },
-      { name: "FastAPI", slug: "fastapi" },
+      { name: "LLMs and RAG" },
+      { name: "Chatbot proof of concept" },
     ],
   },
   {
-    title: "Programming & Scripting",
+    title: "Scripting & Operating Systems",
     icon: Code,
     skills: [
       { name: "Python", slug: "python" },
       { name: "Bash", slug: "gnubash" },
+      { name: "PowerShell" },
+      { name: "Linux" },
+      { name: "Windows Server" },
     ],
   },
   {
-    title: "Version Control",
-    icon: Database,
+    title: "Networking",
+    icon: Globe,
     skills: [
-      { name: "Git", slug: "git" },
-      { name: "GitHub", slug: "github" },
+      { name: "VNets and VPCs" },
+      { name: "Subnets and NSGs" },
+      { name: "DNS and Load Balancers" },
+      { name: "Private Endpoints" },
     ],
   },
 ];
@@ -1064,41 +1090,51 @@ function SkillsSection() {
 
 const experiences = [
   {
-    title: "Cloud & DevOps Engineer",
+    title: "Azure DevOps Engineer",
+    company: "Wipro",
+    location: "Hyderabad, India",
+    period: "August 2025 – Present",
+    clients: [
+      {
+        title: "Azure DevOps Engineer — Financial Services Migration",
+        client: "Client: US-based Financial Services",
+        highlights: [
+          "Supported on-premises-to-Azure migration for financial services workloads, including Azure Landing Zone and shared platform services",
+          "Provisioned Azure infrastructure with reusable Terraform modules to standardize environment deployments",
+          "Supported Azure networking and access controls across virtual networks, subnets, network security groups, and Azure RBAC",
+          "Worked with application and infrastructure teams to validate connectivity, DNS resolution, and platform dependencies during migration",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Azure Cloud Administration, DevOps & SRE",
     company: "Tata Consultancy Services (TCS)",
     location: "Hyderabad, India",
     period: "June 2022 – July 2025",
     clients: [
       {
-        title: "DevOps Engineer (Azure)",
+        title: "Azure Cloud Administration, DevOps & SRE",
         client: "Client: US-based Education Services",
         highlights: [
-          "3+ years of hands-on experience in Azure Administration and Azure DevOps, delivering secure, scalable, and highly available cloud infrastructure for enterprise applications",
-          "Designed, built, and maintained 20+ Azure DevOps CI/CD pipelines, reducing deployment time by 70% and enabling faster, reliable software releases",
-          "Automated infrastructure provisioning using Terraform (Infrastructure as Code), reducing manual effort by 80% and ensuring consistent, repeatable deployments across environments",
-          "Provisioned, configured, and administered 100+ Azure resources, including Virtual Machines (Linux: Ubuntu, RHEL; Windows Server 2016/2019), VNets, NSGs, Storage Accounts, Public IPs, Load Balancers, and Virtual Disks",
-          "Deployed, managed, and troubleshot containerized applications on Azure Kubernetes Service (AKS) using Docker, improving application scalability, availability, and resource utilization",
-          "Automated server provisioning, configuration management, and application deployments using Ansible Playbooks, significantly reducing configuration drift and manual intervention",
-          "Implemented proactive monitoring, logging, and alerting using Azure Monitor, Log Analytics, Application Insights, and KQL, reducing Mean Time to Resolution (MTTR) by 40%",
-          "Configured and managed Azure Active Directory (Azure AD), RBAC, Key Vault, Traffic Manager, and Load Balancers to implement enterprise-grade identity management, secure access control, and high availability",
-          "Developed automation scripts using PowerShell, Azure CLI, and YAML to streamline operational tasks, infrastructure management, and deployment workflows",
-          "Managed source code using Git with feature branching, pull requests, code reviews, and integrated automated build validation within Azure DevOps pipelines",
-          "Administered Azure Networking components including VNets, Subnets, NSGs, Route Tables, Private Endpoints, DNS, and Storage Replication (LRS/GRS/ZRS) to ensure secure and resilient cloud connectivity",
-          "Worked with Azure Web Apps, App Service deployments, and deployment slots to support zero-downtime application releases",
-          "Collaborated with cross-functional Agile teams, participating in sprint planning, release management, incident resolution, and production support while consistently achieving 99.9% service availability",
-          "Performed infrastructure monitoring, root cause analysis (RCA), troubleshooting, and performance optimization to improve system stability, security, and operational efficiency",
+          "Supported Azure infrastructure and production releases for EdTech workloads across compute, networking, storage, and Key Vault",
+          "Built and maintained 20+ Azure DevOps pipelines for application builds and deployments, reducing deployment time by 70%",
+          "Maintained pipelines for application deployments and Terraform-based infrastructure changes",
+          "Supported AKS workloads and investigated deployment, pod health, and application connectivity issues",
+          "Handled L2 production incidents in ServiceNow and used monitoring data to troubleshoot and document root causes",
+          "Monitored production workloads using Datadog, Azure Monitor, Application Insights, Log Analytics, and KQL",
+          "Performed Linux and Windows VM patching and post-maintenance validation during scheduled change windows",
+          "Coordinated incident response with application and infrastructure teams and guided L1 associates on triage and escalation",
         ],
       },
       {
-        title: "Cloud & DevOps Engineer",
+        title: "Cloud & DevOps Engineer — Financial Services Migration",
         client: "Client: US-based Financial Services",
         highlights: [
-          "Led the end-to-end migration of on-premises infrastructure to Microsoft Azure, covering workload assessment, replication, phased cutover and post-migration validation",
-          "Provisioned and managed cloud infrastructure using Azure Bicep (Infrastructure as Code), enabling repeatable, consistent deployments of resource groups, VNets, storage, compute and networking components",
-          "Designed, built and maintained CI/CD pipelines in Azure DevOps to automate build, test and deployment of migrated workloads across dev, test and production environments",
-          "Established secure hybrid connectivity between the on-premises datacenter and Azure (VPN gateway, VNets, NSGs) to support phased workload migration",
-          "Planned and executed cutover windows with rollback strategies, ensuring minimal downtime and zero data loss during migration initiatives",
-          "Assisted in cloud setup, deployment, and migration activities while modernizing legacy server workloads onto Azure",
+          "Contributed to an on-premises-to-Azure migration and Azure Landing Zone components for financial services workloads",
+          "Provisioned Azure infrastructure with Azure Bicep for repeatable resource and environment deployments",
+          "Built Azure DevOps CI/CD pipelines to automate deployment of migrated workloads across environments",
+          "Supported hybrid connectivity, cutover planning, and post-migration validation with application and infrastructure teams",
         ],
       },
     ],
@@ -1500,6 +1536,15 @@ function MissionSection() {
                     <Linkedin className="w-4 h-4" />
                     Connect on LinkedIn
                   </a>
+                  <a
+                    href={resumePdf.url}
+                    download="Shakeer_Mohammed_Resume.pdf"
+                    className="inline-flex items-center gap-2 rounded-full glass glass-pill-hover px-6 py-3 text-sm font-medium text-foreground transition-all"
+                    aria-label="Download resume PDF"
+                  >
+                    <Download className="w-4 h-4" />
+                    Download Resume (PDF)
+                  </a>
                 </div>
               </div>
 
@@ -1625,7 +1670,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <p className="text-sm font-semibold text-foreground">Shakeer Mohammed</p>
-            <p className="text-sm text-muted-foreground">DevOps / Cloud Engineer | MLOps Enthusiast</p>
+                    <p className="text-sm text-muted-foreground">Azure DevOps Engineer | Platform Engineering | SRE</p>
             <Link
               to="/azure-devops-vs-github-actions"
               className="mt-1 inline-block text-sm text-primary hover:underline"
